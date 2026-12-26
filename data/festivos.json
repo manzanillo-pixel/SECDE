@@ -21,6 +21,23 @@
         "poesias": [],
         "programas": []
       }
+    },
+    {
+      "id": "Semana Santa",
+      "nombre": "Semana Santa",
+      "descripcion": "Los ultimos siete dias de Jesus sobre la tierra",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYWQijEh-1LbDzfAbT2pbsSWAdn4s6IONdRnw3vGLKzw&s=10",
+      "contenido": {
+        "estudios": [],
+        "predicacion": [],
+        "canciones": [],
+        "cantos": [],
+        "dramas": [],
+        "himnos": [],
+        "lecturas": [],
+        "poesias": [],
+        "programas": []
+      }
     }
   ]
 }
