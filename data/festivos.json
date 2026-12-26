@@ -28,7 +28,12 @@
       "descripcion": "Los ultimos siete dias de Jesus sobre la tierra",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYWQijEh-1LbDzfAbT2pbsSWAdn4s6IONdRnw3vGLKzw&s=10",
       "contenido": {
-        "estudios": [],
+        "estudios": [
+          {
+            "titulo": "estudio de ejemplo",
+            "texto": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"
+          }
+        ],
         "predicacion": [],
         "canciones": [],
         "cantos": [],
