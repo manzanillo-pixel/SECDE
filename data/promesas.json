@@ -1,3 +1,10 @@
 {
-  "promesas": []
+  "promesas": [
+    {
+      "categoria": "Salud",
+      "texto": "El justo floresera como la palmera",
+      "referencia": "Salmo 92:12",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMFFalnKWPkJVbXkmuKqWfGdnr6po9XaNtqhALDzFa08a_amzSeHFattBd&s=10"
+    }
+  ]
 }
